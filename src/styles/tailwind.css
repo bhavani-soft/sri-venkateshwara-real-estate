@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #111A16;
+    background-color: #FAF9F6;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white font-barlow font-semibold uppercase tracking-wider px-6 py-3 transition-all duration-300 hover:bg-accent-dark hover:shadow-btn active:scale-95;
+  }
+  .btn-secondary {
+    @apply bg-primary text-white font-barlow font-semibold uppercase tracking-wider px-6 py-3 transition-all duration-300 hover:bg-primary-light active:scale-95;
+  }
+  .btn-outline {
+    @apply border-2 border-accent text-accent font-barlow font-semibold uppercase tracking-wider px-6 py-3 transition-all duration-300 hover:bg-accent hover:text-white active:scale-95;
+  }
+  .btn-gold {
+    @apply bg-gold text-white font-barlow font-semibold uppercase tracking-wider px-6 py-3 transition-all duration-300 hover:bg-gold-dark active:scale-95;
+  }
+  .section-title {
+    @apply font-display text-3xl md:text-4xl font-bold text-primary leading-tight;
+  }
+  .section-subtitle {
+    @apply font-body text-gray-500 text-base md:text-lg mt-3 leading-relaxed;
+  }
+  .property-card {
+    @apply bg-white rounded-lg overflow-hidden shadow-card transition-all duration-300 hover:shadow-card-hover hover:-translate-y-1;
+  }
+  .nav-link {
+    @apply font-heading font-medium text-sm uppercase tracking-wider transition-colors duration-200 hover:text-accent;
+  }
+  .badge {
+    @apply inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full;
+  }
+  .input-field {
+    @apply w-full border border-gray-200 bg-white px-4 py-3 text-sm font-body focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors duration-200;
+  }
+  .stat-card {
+    @apply text-center p-6 bg-white rounded-lg shadow-card;
+  }
+  .feature-icon {
+    @apply w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-4;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  }
+  .text-shadow-lg {
+    text-shadow: 0 4px 20px rgba(0,0,0,0.7);
+  }
+  .bg-overlay {
+    background: linear-gradient(135deg, rgba(0,51,102,0.85) 0%, rgba(0,31,63,0.75) 100%);
+  }
+  .bg-overlay-dark {
+    background: rgba(0,0,0,0.6);
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Hero slider dots */
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.hero-dot.active {
+  background: #E37D32;
+  width: 28px;
+  border-radius: 5px;
+}
+
+/* Animated underline */
+.animated-underline {
+  position: relative;
+  display: inline-block;
+}
+.animated-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #E37D32;
+  transition: width 0.3s ease;
+}
+.animated-underline:hover::after {
+  width: 100%;
+}
+
+/* Property card image zoom */
+.property-img-wrap {
+  overflow: hidden;
+}
+.property-img-wrap img {
+  transition: transform 0.5s ease;
+}
+.property-card:hover .property-img-wrap img {
+  transform: scale(1.05);
+}
+
+/* Floating WhatsApp button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Mobile menu transition */
+.mobile-menu {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+.mobile-menu.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: white;
+  border-left: 4px solid #E37D32;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+/* Section divider */
+.section-divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #E37D32, #C7A351);
+  border-radius: 2px;
+}
+
+/* Amenity tag */
+.amenity-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #F0F3F7;
+  border: 1px solid #dee2e6;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #26282B;
+  transition: all 0.2s ease;
+}
+.amenity-tag:hover {
+  background: #003366;
+  color: white;
+  border-color: #003366;
+}
+
+/* Progress bar */
+.progress-bar {
+  height: 6px;
+  background: #dee2e6;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #003366, #E37D32);
+  border-radius: 3px;
+  transition: width 1s ease;
+}
+
+/* Map embed */
+.map-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Scroll animation classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom scrollbar for property list */
+.property-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.property-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.property-scroll::-webkit-scrollbar-thumb {
+  background: #E37D32;
+  border-radius: 2px;
+}
