@@ -127,7 +127,7 @@ export default function AmenitiesSection() {
             <div className="section-divider mb-6" />
             <div className="map-container shadow-card-hover">
               <iframe
-                src="https://maps.google.com/maps?cid=3326172672333211938&output=embed"
+                src="https://maps.google.com/maps?cid=13100378036224352141&output=embed"
                 width="100%"
                 height="350"
                 style={{ border: 0 }}
@@ -153,7 +153,7 @@ export default function AmenitiesSection() {
                   </div>
                   <div className="flex flex-col sm:flex-row gap-x-3 gap-y-1 mt-2">
                     <a href="tel:+919966695266" className="text-xs text-accent font-semibold hover:underline">📞 +91 99666 95266 (Primary)</a>
-                    <a href="tel:+919949602399" className="text-xs text-accent font-semibold hover:underline">📞 +91 99496 02399</a>
+                    <a href="tel:+919704229996" className="text-xs text-accent font-semibold hover:underline">📞 +91 97042 29996</a>
                   </div>
                 </div>
               </div>

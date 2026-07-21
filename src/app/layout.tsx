@@ -28,9 +28,9 @@ export default function RootLayout({
     "@type": "RealEstateAgent",
     "name": "Sri Venkateshwara Real Estate",
     "image": "https://srivenkateshwararealestate.com/logo.png",
-    "@id": "https://maps.google.com/?cid=3326172672333211938",
+    "@id": "https://maps.google.com/?cid=13100378036224352141",
     "url": "https://srivenkateshwararealestate.com",
-    "telephone": ["+919966695266", "+919949602399"],
+    "telephone": ["+919966695266", "+919704229996"],
     "priceRange": "₹12L - ₹1.5Cr",
     "address": {
       "@type": "PostalAddress",
@@ -42,8 +42,8 @@ export default function RootLayout({
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "17.1517",
-      "longitude": "78.4357"
+      "latitude": "17.13779",
+      "longitude": "78.3804817"
     },
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
@@ -60,7 +60,7 @@ export default function RootLayout({
       "closes": "21:00"
     },
     "sameAs": [
-      "https://maps.google.com/?cid=3326172672333211938"
+      "https://maps.google.com/?cid=13100378036224352141"
     ]
   };
 

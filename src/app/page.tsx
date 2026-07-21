@@ -250,14 +250,14 @@ export default function MobileAppPage() {
               </button>
 
               <button
-                onClick={() => handleCall('+919949602399')}
+                onClick={() => handleCall('+919704229996')}
                 className="flex flex-col items-center justify-center p-4 bg-white border border-accent/10 rounded-xl shadow-card text-center group"
               >
                 <div className="w-10 h-10 bg-primary/10 text-primary rounded-full flex items-center justify-center text-lg mb-2 group-hover:bg-primary group-hover:text-white transition-all">
                   ☎️
                 </div>
                 <span className="font-heading font-bold text-xs text-primary">Call Secondary</span>
-                <span className="text-[9px] text-gray-400 mt-0.5">9949602399</span>
+                <span className="text-[9px] text-gray-400 mt-0.5">9704229996</span>
               </button>
 
               <button
@@ -460,7 +460,7 @@ export default function MobileAppPage() {
             {/* Map Embed */}
             <div className="rounded-xl overflow-hidden shadow-md border border-gray-100 bg-white mb-6">
               <iframe
-                src="https://maps.google.com/maps?cid=3326172672333211938&output=embed"
+                src="https://maps.google.com/maps?cid=13100378036224352141&output=embed"
                 width="100%"
                 height="280"
                 style={{ border: 0 }}

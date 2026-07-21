@@ -78,7 +78,7 @@ export default function ContactSection() {
                   <div>
                     <div className="font-heading font-semibold text-sm text-white/60 uppercase tracking-wider mb-1">Phone</div>
                     <a href="tel:+919966695266" className="font-body text-white hover:text-gold transition-colors block">+91 99666 95266 (Primary)</a>
-                    <a href="tel:+919949602399" className="font-body text-white hover:text-gold transition-colors block">+91 99496 02399</a>
+                    <a href="tel:+919704229996" className="font-body text-white hover:text-gold transition-colors block">+91 97042 29996</a>
                   </div>
                 </div>
 

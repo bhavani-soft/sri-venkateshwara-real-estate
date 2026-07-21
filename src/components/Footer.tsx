@@ -150,7 +150,7 @@ export default function Footer() {
                   </svg>
                   <div>
                     <a href="tel:+919966695266" className="font-body text-gray-400 hover:text-accent text-sm transition-colors block">+91 99666 95266</a>
-                    <a href="tel:+919949602399" className="font-body text-gray-400 hover:text-accent text-sm transition-colors block">+91 99496 02399</a>
+                    <a href="tel:+919704229996" className="font-body text-gray-400 hover:text-accent text-sm transition-colors block">+91 97042 29996</a>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">

@@ -43,7 +43,7 @@ export default function WhatsAppFloat() {
 
         {/* Maps Location Button */}
         <a
-          href="https://maps.google.com/?cid=3326172672333211938"
+          href="https://maps.google.com/?cid=13100378036224352141"
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 flex flex-col items-center justify-center gap-1 bg-accent text-white py-2 rounded-lg active:scale-95 transition-all text-center"
